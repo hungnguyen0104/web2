@@ -37,6 +37,8 @@
     <!-- style resets -->
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="style.css">
+    <!-- animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <title>Web cua hunggg</title>
 </head>
 
@@ -99,19 +101,21 @@
         <!-- uor service -->
         <section class="service">
             <div class="container">
-                <h2 class="service__heading section--heading">Our services
+                <h2 class="service__heading section--heading" data-aos="fade-up">Our services
                 </h2>
-                <p class="service__decs section--decs">Exceptional dental care for all ages. Your great smile begins
+                <p class="service__decs section--decs" data-aos="fade-up">Exceptional dental care for all ages. Your
+                    great smile begins
                     with a great dentist.</p>
                 <div class="service__row">
                     <!-- service lift -->
                     <figure>
-                        <img src="images/pexels-ahmetyuksek-34123137.jpg" alt="" class="service__img">
+                        <img src="images/pexels-ahmetyuksek-34123137.jpg" alt="" class="service__img"
+                            data-aos="fade-up">
                     </figure>
                     <!-- service right -->
                     <div class="service__list">
                         <!-- item1 -->
-                        <section class="service-item">
+                        <secti data-aos="fade-left" on class="service-item" data-aos="fade-left">
                             <div class="service-item__icon">
                                 <svg width="22" height="24" viewBox="0 0 22 24" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
@@ -129,9 +133,9 @@
                                     Everything you expect and then some. Cleanings, fillings, and x-rays.
                                 </div>
                             </div>
-                        </section>
+                        </secti>
                         <!-- item2 -->
-                        <section class="service-item">
+                        <section class="service-item" data-aos="fade-left">
                             <div class="service-item__icon">
                                 <svg width="22" height="24" viewBox="0 0 22 24" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
@@ -151,7 +155,7 @@
                             </div>
                         </section>
                         <!-- item3 -->
-                        <section class="service-item">
+                        <section class="service-item" data-aos="fade-left">
                             <div class="service-item__icon">
                                 <svg width="22" height="24" viewBox="0 0 22 24" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
@@ -171,7 +175,8 @@
                                 </div>
                             </div>
                         </section>
-                        <a href="" class="btn service__btn">All Services</a>
+                        <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" href=""
+                            class="btn service__btn">All Services</a>
                     </div>
                 </div>
             </div>
@@ -180,27 +185,28 @@
         <!-- work -->
         <section class="work">
             <div class="container">
-                <h2 class="section--heading">How it works</h2>
-                <p class="work__decs">Exceptional dental care for all ages. Your great smile begins with a great
+                <h2 class="section--heading " data-aos="zoom-out-right">How it works</h2>
+                <p data-aos="zoom-out-right" class="work__decs">Exceptional dental care for all ages. Your great smile
+                    begins with a great
                     dentist.
                 </p>
                 <div class="work__list">
                     <!-- item1 -->
-                    <div class="work__item">
+                    <div class="work__item" data-aos="flip-left" data-aos-duration="1200">
                         <img src="images/find.svg" alt="" class="work__item--icon">
                         <h3 class="work__item--heading">Search doctor</h3>
                         <p class="work__item--decs">Search a doctor by education, qualifications or experience-contact
                             for inquiry.</p>
                         <a href="" class="worl__item--more">Learn More</a>
                     </div>
-                    <div class="work__item">
+                    <div class="work__item" data-aos="flip-right" data-aos-duration="1200">
                         <img src="images/Orion_find-user.svg" alt="" class="work__item--icon">
                         <h3 class="work__item--heading">Find best doctor</h3>
                         <p class="work__item--decs">Search a doctor by education, qualifications or experience-contact
                             for inquiry.</p>
                         <a href="" class="worl__item--more">Learn More</a>
                     </div>
-                    <div class="work__item">
+                    <div class="work__item" data-aos="flip-down" data-aos-duration="1200">
                         <img src="images/Orion_first-aid-kit.svg" alt="" class="work__item--icon">
                         <h3 class="work__item--heading">Get treatment</h3>
                         <p class="work__item--decs">Search a doctor by education, qualifications or experience-contact
@@ -215,16 +221,20 @@
             <div class="container">
                 <div class="about-row">
                     <div class="about__media">
-                        <img class="about__img--large" src="images/anh-nen-dep-3.jpg" alt="">
-                        <img class="about__img--samll" src="images/anh-nen-dep-1.png" alt="">
+                        <img data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000"
+                            class="about__img--large" src="images/anh-nen-dep-3.jpg" alt="">
+                        <img data-aos="fade-up" data-aos-easing="linear" data-aos-duration="1000"
+                            class="about__img--samll" src="images/anh-nen-dep-1.png" alt="">
                     </div>
                     <div class="about__content">
-                        <h2 class="section--heading">Take back your smile with shine.
+                        <h2 class="section--heading" data-aos="fade-left">Take back your smile with shine.
                         </h2>
-                        <p class="section--decs">If you’re missing multiple teeth due to decay, injury, or the natural
+                        <p class="section--decs" data-aos="fade-left">If you’re missing multiple teeth due to decay,
+                            injury, or the natural
                             aging process, dentures might be the perfect solution.
                         </p>
-                        <a href="" class="btn about__btn">Learn More</a>
+                        <a data-aos="fade-up-left" data-aos-anchor-placement="center-bottom" href=""
+                            class="btn about__btn">Learn More</a>
                     </div>
                 </div>
             </div>
@@ -233,12 +243,12 @@
         <section class="team">
             <div class="container">
                 <div class="team-top">
-                    <h2 class="section--heading">Our virtual dentist</h2>
-                    <a href="" class="btn team__btn">Meet our dentist</a>
+                    <h2 class="section--heading" data-aos="zoom-in-up">Our virtual dentist</h2>
+                    <a href="" class="btn team__btn" data-aos="zoom-in-up">Meet our dentist</a>
                 </div>
                 <div class="team__list">
                     <!-- item1 -->
-                    <div class="team__item">
+                    <div class="team__item" data-aos="fade-right">
                         <div class="tam__avatar">
                             <img src="images/avatar1.png" alt="" class="team__item--avatar">
 
@@ -247,7 +257,7 @@
                         <p class="team__item--decs">DDS, California - Linda University</p>
                     </div>
                     <!-- item2 -->
-                    <div class="team__item">
+                    <div class="team__item" data-aos="fade-up-right">
                         <div class="tam__avatar">
                             <img src="images/avatar2.jpg" alt="" class="team__item--avatar">
 
@@ -256,7 +266,7 @@
                         <p class="team__item--decs">DDS, California - Linda University</p>
                     </div>
                     <!-- item3 -->
-                    <div class="team__item">
+                    <div class="team__item" data-aos="fade-up-left">
                         <div class="tam__avatar">
                             <img src="images/avartar3.jpg" alt="" class="team__item--avatar">
 
@@ -265,7 +275,7 @@
                         <p class="team__item--decs">DDS, California - Linda University</p>
                     </div>
                     <!-- item 4 -->
-                    <div class="team__item">
+                    <div class="team__item" data-aos="fade-left">
                         <div class="tam__avatar"><img src="images/avatar-tho-bay-mau-1.jpg" alt=""
                                 class="team__item--avatar avatar4"></div>
                         <h3 class="team__item--name">Dr. Essence Page</h3>
@@ -300,17 +310,23 @@
                 <div class="install__inner">
                     <!-- install left -->
                     <figure>
-                        <img src="images/Rectangle.png" alt="" class="install__img">
+                        <img data-aos="fade-right" data-aos-duration="600" src="images/Rectangle.png" alt=""
+                            class="install__img">
                     </figure>
                     <!-- install right -->
                     <section class="intall__content">
-                        <h2 class="section--heading install__heading">
+                        <h2 class="section--heading install__heading" data-aos="fade-left" data-aos-duration="600">
                             Take back your smile with dentures</h2>
-                        <p class="install__decs">If you’re missing multiple teeth due to decay, injury, or the natural
+                        <p data-aos="fade-left" data-aos-anchor-placement="center-bottom" data-aos-duration="600"
+                            class="install__decs">If
+                            you’re missing multiple teeth due to decay,
+                            injury, or the natural
                             aging process, dentures might be the perfect solution.</p>
                         <div class="install__row">
-                            <a href=""><img src="images/Google Play outline badge.svg" alt="" class="istall__btn"></a>
-                            <a href=""><img src="images/App Store outline badge.svg" alt="" class="istall__btn"></a>
+                            <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="600"
+                                href=""><img src="images/Google Play outline badge.svg" alt="" class="istall__btn"></a>
+                            <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="600"
+                                href=""><img src="images/App Store outline badge.svg" alt="" class="istall__btn"></a>
                         </div>
                     </section>
                 </div>
@@ -324,27 +340,31 @@
                 <!-- blog left -->
                 <div class="blog__inner">
                     <div class="blog__content">
-                        <h2 class="section--heading blog__heading">Read Latest News & Events.</h2>
-                        <u class="blog__content--decs">Read All Blog</u>
+                        <h2 class="section--heading blog__heading" data-aos="zoom-in-right" data-aos-duration="600">Read
+                            Latest News & Events.</h2>
+                        <u class="blog__content--decs" data-aos="zoom-in-right" data-aos-duration="600">Read All
+                            Blog</u>
                         <div class="control blog__control">
-                            <button class="control__btn">
+                            <button data-aos="zoom-in-right" data-aos-duration="600" class="control__btn">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="6" height="12" viewBox="0 0 6 12"
                                     fill="none">
                                     <path d="M5.5 1L0.5 6L5.5 11" stroke="currentColor" stroke-linecap="round"
                                         stroke-linejoin="round" />
                                 </svg>
+                            </button>
 
 
-                                <button class="control__btn control__btn--next"><svg xmlns="http://www.w3.org/2000/svg"
-                                        width="6" height="12" viewBox="0 0 6 12" fill="none">
-                                        <path d="M5.5 1L0.5 6L5.5 11" stroke="currentColor" stroke-linecap="round"
-                                            stroke-linejoin="round" />
-                                    </svg></button>
+                            <button data-aos="zoom-in-left" data-aos-duration="600"
+                                class="control__btn control__btn--next"><svg xmlns="http://www.w3.org/2000/svg"
+                                    width="6" height="12" viewBox="0 0 6 12" fill="none">
+                                    <path d="M5.5 1L0.5 6L5.5 11" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg></button>
                         </div>
                     </div>
                     <div class="blog__list">
                         <!-- item1 -->
-                        <div class="blog__item">
+                        <div class="blog__item" data-aos="zoom-out-up" data-aos-duration="600">
                             <div class="blog__item--wrap">
                                 <img class="blog__item--img" src="images/pexels-ahmetyuksek-34123137.jpg" alt="">
                                 <div class="blog__item--content">
@@ -361,7 +381,7 @@
 
                         </div>
                         <!-- item2 -->
-                        <div class="blog__item">
+                        <div class="blog__item" data-aos="zoom-out-down" data-aos-duration="600">
                             <div class="blog__item--wrap"> <img class="blog__item--img"
                                     src="images/80568cc732c317e75532e3ac5cbe45a2.jpg" alt=""></div>
                             <div class="blog__item--content">
@@ -383,22 +403,23 @@
         <section class="appointment">
             <div class="container">
                 <div class="appointment__inner">
-                    <h2 class="section--heading appointment__heading">
+                    <h2 class="section--heading appointment__heading" data-aos="fade-up" data-aos-duration="600">
                         Always welcoming new patients
                     </h2>
-                    <p class="section--decs appoinment__decs">
+                    <p class="section--decs appoinment__decs" data-aos="fade-up" data-aos-duration="600">
                         Take control of your dental health and get the personalized care you deserve. Call (541)
                         772-8846 to
                         schedule
                     </p>
-                    <a href="" class="btn appointment__btn">Appointment</a>
+                    <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="800" href=""
+                        class="btn appointment__btn">Appointment</a>
                 </div>
             </div>
 
         </section>
     </main>
     <!-- footer -->
-    <section class="footer">
+    <section class="footer" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1200">
         <div class="container">
             <div class="footer__top">
                 <!-- footer columns 1 -->
@@ -473,6 +494,31 @@
             </div>
         </div>
     </section>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            // Cài đặt chung (Global settings)
+            disable: false, // vô hiệu hóa AOS. Có thể đặt 'phone', 'tablet', 'mobile', true/false, hoặc function
+            startEvent: 'DOMContentLoaded', // sự kiện dùng để khởi tạo AOS (thường là khi tài liệu được tải xong)
+            initClassName: 'aos-init', // lớp (class) được thêm vào phần tử sau khi AOS được khởi tạo
+            animatedClassName: 'aos-animate', // lớp được thêm vào phần tử khi hiệu ứng hoạt động
+            useClassNames: false, // nếu true, AOS sẽ tự thêm tên hiệu ứng (trong data-aos) vào class của phần tử
+            disableMutationObserver: false, // nếu true, tắt việc tự động phát hiện phần tử mới thêm vào DOM (nâng cao)
+            debounceDelay: 50, // thời gian chờ (ms) khi thay đổi kích thước cửa sổ (resize)
+            throttleDelay: 99, // thời gian chờ (ms) khi cuộn trang (scroll)
+
+            // Cài đặt riêng cho từng phần tử (có thể ghi đè bằng thuộc tính data-aos-*)
+            offset: 250, // khoảng cách (px) từ vị trí phần tử đến điểm kích hoạt hiệu ứng
+            delay: 0, // độ trễ trước khi hiệu ứng bắt đầu (0–3000 ms, bước 50 ms)
+            duration: 400, // thời gian chạy hiệu ứng (0–3000 ms, bước 50 ms)
+            easing: 'ease', // kiểu chuyển động (easing) của hiệu ứng
+            once: false, // nếu true, hiệu ứng chỉ chạy một lần khi cuộn xuống
+            mirror: false, // nếu true, hiệu ứng sẽ chạy ngược lại khi cuộn lên
+            anchorPlacement: 'top-bottom', // xác định vị trí phần tử trong cửa sổ để kích hoạt hiệu ứng
+        }
+
+        );
+    </script>
 </body>
 
 </html>
