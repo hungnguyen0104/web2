@@ -1,0 +1,247 @@
+/* pc */
+@media (min-width:992px) {
+
+    /* ============== header ================================ */
+    .mobile-header {
+
+        display: none;
+    }
+}
+
+/* tablet & mobile */
+@media(max-width:991.98px) {
+
+    /* ẩn navbar */
+    .navbar {
+        display: none;
+    }
+
+    /* di chuyển logo ra giữa */
+
+    .header-top {
+        position: relative;
+
+    }
+
+    .logo--header {
+        position: absolute;
+        left: 50%;
+        translate: -50% -50%;
+
+    }
+
+    /*  3 căn lại vị trí của icon menu */
+    .menu-header__icon {
+        position: absolute;
+        top: 42px;
+        left: 22px;
+        height: 20px;
+        width: 20px;
+
+        color: #ffffff;
+    }
+
+    /*4 overlay */
+    .menu-overlay {
+        position: fixed;
+        background: rgba(0, 0, 0, 0.3);
+        inset: 0;
+        z-index: 1;
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    /* kiểm tra menu checkbox được checked không */
+    .navbar--checkbox:checked~.menu-overlay {
+        opacity: 1;
+        visibility: visible;
+
+    }
+
+    /* 6 menu nav mobile */
+    .menu-list {
+        padding: 60px;
+
+
+        position: fixed;
+        background: rgb(137, 86, 61);
+        inset: 0 40% 0 0;
+        z-index: 2;
+        transform: translateX(-100%);
+        transition: 0.5s;
+    }
+
+    /* nếu checkbox đc check hiện menu */
+    .navbar--checkbox:checked~.menu-list {
+        transform: translateX(0);
+
+    }
+
+    /* menutop */
+    .menu-list__top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .close__menu {
+        height: 24px;
+        width: 24px;
+        color: #ffffff;
+    }
+
+    #navbar__list--mobile {
+        margin-top: 30px;
+    }
+
+    .navbar__link {
+        display: block;
+        font-size: 2.5rem;
+    }
+
+    .navbar__link:hover {
+        background-color: rgb(107, 157, 157);
+    }
+
+    /* ========== khối hero ==================== */
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero__content {
+        text-align: center;
+        width: 80%;
+        margin: 20px auto;
+        order: 2;
+    }
+
+    .hero__media {
+        order: 1;
+    }
+
+
+    .hero__row {
+        justify-content: center;
+    }
+
+    /* ==================== khối services ============================ */
+    .service__row {
+        row-gap: 30px;
+
+        flex-direction: column;
+    }
+
+    .service__img {
+        width: 100vh;
+    }
+
+    .service__list {
+        text-align: center;
+    }
+
+
+    .service-item {
+        text-align: start;
+        width: 100%;
+    }
+
+    /* ======================== work =========================== */
+
+
+    .work__list {
+        row-gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    /* ============= about ============ */
+    .about-row {
+        flex-direction: column;
+    }
+
+    .about__media {
+        width: 100%;
+    }
+
+    .about__content {
+        width: 90%;
+        text-align: center;
+        margin-top: 25px;
+    }
+
+    .about__img--samll {
+        display: none;
+    }
+
+    .about__img--large {
+        width: 100%;
+        border-radius: 15px;
+
+    }
+
+    /* =============== team ============================= */
+    .team__list {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+    .team__item {
+        border-radius: 8px;
+    }
+
+    .team__item--avatar {
+        margin: 0 auto;
+        border-radius: 10px;
+    }
+
+    /* =======  install  ========= */
+    .install__img {
+        display: none;
+    }
+
+    .intall__content {
+        width: 90%;
+    }
+
+    /* ============= blog ======================= */
+    .blog__inner {
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .blog__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        order: 2;
+
+    }
+
+    .blog-item__thumb {
+        justify-content: space-evenly;
+        display: flex;
+        order: 1;
+    }
+
+
+
+}
+
+
+
+/* tablet */
+@media (min-width:768px) and (max-width:991.98px) {
+    .footer--hiden--tablet {
+        display: none;
+    }
+
+    .footer__top {
+        grid-template-columns: 0.5fr 0.5fr 1fr;
+    }
+
+}
+
+/* mobile */
+@media (max-width:767.98px; ) {}
