@@ -128,12 +128,14 @@
     /* ==================== khối services ============================ */
     .service__row {
         row-gap: 30px;
+        padding: 40px 0;
 
         flex-direction: column;
     }
 
     .service__img {
-        width: 100vh;
+        width: 100%;
+        height: auto;
     }
 
     .service__list {
@@ -152,6 +154,11 @@
     .work__list {
         row-gap: 30px;
         grid-template-columns: 1fr;
+    }
+
+    .work__item {
+        padding: 15px;
+        width: 835px;
     }
 
     /* ============= about ============ */
@@ -183,6 +190,7 @@
     .team__list {
         grid-template-columns: repeat(2, 1fr);
         row-gap: 30px;
+        column-gap: 0;
     }
 
     .team__item {
@@ -209,6 +217,12 @@
         flex-direction: column;
     }
 
+    .blog__list {
+        justify-content: center;
+        display: flex;
+
+    }
+
     .blog__content {
         display: flex;
         flex-direction: column;
@@ -227,6 +241,8 @@
 
 
 
+
+
 }
 
 
@@ -241,7 +257,184 @@
         grid-template-columns: 0.5fr 0.5fr 1fr;
     }
 
+    .footer__columns--email {
+        width: 300px;
+    }
+
+    .show-on-mobile {
+        display: none;
+    }
+
 }
 
-/* mobile */
-@media (max-width:767.98px; ) {}
+/*ơ================================ mobile =================================================================================*/
+@media (max-width:767.98px) {
+
+    /* navbar */
+    .header__action {
+        display: none;
+    }
+
+
+    .menu-list {
+        inset: 0 40% 0 0;
+        padding: 20px;
+    }
+
+    .navbar__item {
+        list-style-type: none;
+    }
+
+    .show-on-mobile {
+        border-top: 3px solid rgb(79, 72, 65);
+
+
+    }
+
+    /* ======================hero============================= */
+    .hero__img--small {
+        display: none;
+    }
+
+    .hero__images {}
+
+    .hero__img--large {
+        width: 100%;
+        height: auto;
+
+    }
+
+    .hero__heading {
+        font-size: 3rem;
+    }
+
+    .hero__decs {
+        font-size: 1rem;
+    }
+
+    .hero__row .btn {
+        min-width: 120px;
+        line-height: 50px;
+        font-size: 1rem;
+    }
+
+    .hero__phone {
+        font-size: 1rem;
+    }
+
+    /* =====================services ====================================*/
+
+    .service {
+        padding: 40px 0;
+    }
+
+    .service__heading {
+        font-size: 3rem;
+
+    }
+
+    .service__decs {
+        width: 93%;
+        font-size: 1.2rem;
+        margin: 9px auto;
+        color: black;
+    }
+
+    .service__img {
+        height: auto;
+        width: 100%;
+    }
+
+
+    /* ===============  work ======================= */
+    .work__decs {
+        width: 100%;
+    }
+
+    .work__item {
+        padding: 20px;
+    }
+
+    .work__item--icon {
+        width: 40px;
+    }
+
+    .work__item--heading {
+        font-size: 3rem;
+    }
+
+    .work__item--decs {
+        font-size: 1.2rem;
+    }
+
+    /* ============ about ===================== */
+    .about__content .section--heading {
+        font-size: 3rem;
+    }
+
+    .about__content .section--decs {
+        font-size: 1.3rem;
+
+    }
+
+    /* ============== team ============= */
+    .team__list {
+        grid-template-columns: 1fr;
+    }
+
+    .install__inner {
+        margin: 40px 0 70px;
+        padding: 0;
+        height: 335px;
+    }
+
+    .install__heading {
+        font-size: 3rem;
+    }
+
+    .install__decs {
+        font-size: 1.3rem;
+    }
+
+
+    /* =================== blog ==================== */
+    .blog__list {
+
+        row-gap: 40px;
+        grid-template-columns: 1fr
+    }
+
+    .blog__inner {
+        gap: 0;
+    }
+
+    .blog__heading {
+        font-size: 3rem;
+    }
+
+    .blog__item {
+        margin: 0 auto;
+    }
+
+    /* ===========  appointment ======== ============== */
+    .appointment {
+        margin: 40px 0;
+    }
+
+    .appointment__inner {
+        padding: 40px 0;
+    }
+
+    .appointment__heading {
+        font-size: 3rem;
+    }
+
+    .appoinment__decs {
+        font-size: 1.3rem;
+    }
+
+    .footer__top {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+}

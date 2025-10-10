@@ -141,6 +141,19 @@
                 // sao chép
                 navMobile.innerHTML = navPC.innerHTML;
             </script>
+            <!-- dấu gạch ngăn cách -->
+            <div class="separate">
+                <div class="show-on-mobile">
+                    <li class="navbar__item">
+                        <a href="" class="navbar__link">Log In</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="" class="navbar__link">Sign Up</a>
+                    </li>
+                </div>
+
+            </div>
+
         </div>
 
     </div>
@@ -162,9 +175,12 @@
                     with a great dentist.</p>
                 <div class="service__row">
                     <!-- service lift -->
-                    <figure>
-                        <img src="images/pexels-ahmetyuksek-34123137.jpg" alt="" class="service__img">
-                    </figure>
+                    <div class="service__media">
+                        <figure class="service--mdia__img">
+                            <img data-aos="fade-up" src="images/pexels-ahmetyuksek-34123137.jpg" alt=""
+                                class="service__img">
+                        </figure>
+                    </div>
                     <!-- service right -->
                     <div class="service__list">
                         <!-- item1 -->
@@ -275,9 +291,11 @@
                 <div class="about-row">
                     <div class="about__media">
                         <img data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000"
-                            class="about__img--large" src="images/anh-nen-dep-3.jpg" alt="">
+                            data-aos-anchor-placement="center-bottom" class="about__img--large"
+                            src="images/anh-nen-dep-3.jpg" alt="">
                         <img data-aos="fade-up" data-aos-easing="linear" data-aos-duration="1000"
-                            class="about__img--samll" src="images/anh-nen-dep-1.png" alt="">
+                            data-aos-anchor-placement="center-bottom" class="about__img--samll"
+                            src="images/anh-nen-dep-1.png" alt="">
                     </div>
                     <div class="about__content">
                         <h2 class="section--heading" data-aos="fade-left">Take back your smile with shine.
@@ -393,12 +411,13 @@
                 <!-- blog left -->
                 <div class="blog__inner">
                     <div class="blog__content">
-                        <h2 class="section--heading blog__heading" data-aos="zoom-in-right" data-aos-duration="600">Read
+                        <h2 class="section--heading blog__heading" data-aos="zoom-in-right" data-aos-duration="800">Read
                             Latest News & Events.</h2>
-                        <u class="blog__content--decs" data-aos="zoom-in-right" data-aos-duration="600">Read All
+                        <u class="blog__content--decs" data-aos="zoom-in-right" data-aos-duration="600"
+                            data-aos-anchor-placement="center-bottom">Read All
                             Blog</u>
                         <div class="control blog__control">
-                            <button data-aos="zoom-in-right" data-aos-duration="600" class="control__btn">
+                            <button data-aos="zoom-in-right" data-aos-duration="800" class="control__btn">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="6" height="12" viewBox="0 0 6 12"
                                     fill="none">
                                     <path d="M5.5 1L0.5 6L5.5 11" stroke="currentColor" stroke-linecap="round"
@@ -519,7 +538,7 @@
                     </ul>
                 </div>
                 <!-- footer columns 4 -->
-                <div class="footer__columns">
+                <div class="footer__columns footer__columns--email">
                     <h3 class="footer__heading">
                         Stay In Touch
                     </h3>
